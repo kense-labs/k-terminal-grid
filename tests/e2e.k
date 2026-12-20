@@ -11,5 +11,11 @@ fn main() {
 
     let exact = terminal_grid::paint_grid(2, 2, 4, 11);
     assert(exact.ok && exact.total_w == 11);
+    assert(terminal_grid::grid_diagnostic(0) == "ok");
+    assert(terminal_grid::grid_diagnostic(1) == "invalid_grid_dimensions");
+    assert(terminal_grid::grid_diagnostic(2) == "grid_exceeds_terminal_width");
+    assert(terminal_grid::grid_diagnostic(99) == "unknown_error");
+    let cov_r_1 = terminal_grid::paint_grid(0, 4, 6, 40);
+    assert(!cov_r_1.ok && cov_r_1.rc == 1);
     print("E2E OK");
 }
