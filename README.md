@@ -1,6 +1,6 @@
 # k-terminal-grid
 
-K1249 · 数据网格 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1249 · 数据网格 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端字符数据网格绘制器，按终端可用宽裁剪列数并校验表头与数据行单元格边界。
 
@@ -11,7 +11,7 @@ K1249 · 数据网格 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_grid;`：
 
 ```sh
-k add kense-labs/k-terminal-grid --version "^0.1.0"
+k add kense-labs/k-terminal-grid --version "^0.1.1"
 k lock
 k audit
 ```
